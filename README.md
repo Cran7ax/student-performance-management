@@ -1,55 +1,63 @@
- <div align="center">
+<div align="center">
 
 # Student Performance Management System
 
-*A simple student record management system built with C++.*
+A menu-driven C++ console app for managing student records and performance stats, built from scratch on a singly linked list.
 
-[![C++](https://img.shields.io/badge/C%2B%2B-111111?style=flat-square&logo=cplusplus&logoColor=white)](https://isocpp.org/)
-[![Data Structures](https://img.shields.io/badge/Data_Structures-111111?style=flat-square)](https://en.wikipedia.org/wiki/Data_structure)
-[![OOP](https://img.shields.io/badge/Object--Oriented_Programming-111111?style=flat-square)](https://en.wikipedia.org/wiki/Object-oriented_programming)
+`C++17` · `CLI` · `Singly Linked List` · `0% AI`
 
 </div>
 
 ---
 
-## Overview
+Linked lists look simple on a whiteboard until you actually wire up dynamic memory, pointer traversal, and node deletion inside a working app. I built this solo in pure C++17—no AI, no boilerplate—to get real hands-on practice with OOP and manual data structures instead of just reading about them.
 
-A menu-driven C++ application for managing student records and academic performance.
+Everything runs from a clean terminal menu so you can manage records, pull quick stats, and find the class topper in a few keystrokes.
 
-Built as a hands-on project to practise object-oriented programming and understand how linked lists work in practice.
+### What it does
 
-## Features
+- **Student CRUD:** Add new student records, look up students by ID, update existing entries, and delete nodes cleanly.
+- **Performance view:** Display individual or full class records directly in the console.
+- **Class insights:** Automatically identifies the class topper and computes overall performance statistics.
 
-- Add and manage student records
-- Search students by ID
-- Update and delete records
-- Display student performance
-- Identify the class topper
-- View performance statistics
+### Build & run
 
-## Concepts Used
-
-- Object-Oriented Programming
-- Classes, objects and encapsulation
-- Singly Linked Lists
-- Dynamic memory allocation
-- Pointers and traversal
-
-## Build & Run
-
-Requires a C++ compiler with C++17 support.
+Requires a C++17 compiler (compiled cleanly with strict warning flags).
 
 ```bash
+git clone [https://github.com/Cran7ax/student-performance-management.git](https://github.com/Cran7ax/student-performance-management.git)
+cd student-performance-management
+
 g++ -std=c++17 -Wall -Wextra -Wpedantic "Student Performance Management System.cpp" -o student_manager
-./student_manager
+./student_manager        # Windows: student_manager.exe
 ```
+
+<details>
+<summary><strong>Under the hood & structure</strong></summary>
+
+```text
+student-performance-management/
+└── Student Performance Management System.cpp   # OOP classes, linked list ops & CLI menu
+```
+
+**Core concepts implemented:**
+- **Object-Oriented Programming:** Encapsulated classes and objects handling student records and list state.
+- **Singly Linked List:** Manual node insertion, ID lookup, in-place updates, and pointer relinking on deletion.
+- **Dynamic Memory & Traversal:** Heap-allocated nodes traversed and managed directly with raw pointers.
+- **Strict Compilation:** Built against `-std=c++17 -Wall -Wextra -Wpedantic` to catch edge cases early.
+
+*Scope note: Records currently live in memory for the duration of the session and reset when the program exits.*
+
+</details>
+
+### Still on the list
+
+- File persistence so student records survive restarts
+- Sorting views (by ID, grade, or rank)
+- Splitting the monolith into separate header and source files 👀
 
 ---
 
 <div align="center">
-
-*Built to learn, understand, and get better at C++.*
-
-[Repository](https://github.com/Cran7ax/student-performance-management)
-
+  <sub>Built from scratch in C++17 · No AI, raw pointers, and zero segfaults (mostly) 🥀</sub>
 </div>
